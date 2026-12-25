@@ -1,0 +1,21 @@
+
+date
+cal
+who
+whoami
+echo "Hello OS"
+clear
+history
+wc -l notes/report.txt
+sort notes/report.txt
+grep -n Shell notes/report.txt
+find . -name "*.txt"
+
+cd ~/os-lab/s1
+date > log.txt
+echo "Session 1 Completed" >> log.txt
+cat log.txt
+wc -l < log.txt
+grep -n Shell notes/report.txt | wc -l
+ls missing-file.txt 2> error.txt
+cat error.txt
